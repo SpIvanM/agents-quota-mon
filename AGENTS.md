@@ -37,3 +37,8 @@
    - Max file size: 200–300 lines. Decompose if exceeded. Max function size: 30–50 lines.
 5. **Context Barriers**:
    - Respect `.cursorignore` / `.gitignore`. Do NOT load `docs/archive/` or raw logs into context.
+
+>>>bd>>>
+Если ты оркестратор прочитай /bd/orchestrator.
+Если ты исполнитель прочитай /bd/worker.
+<<<bd<<<

@@ -5,3 +5,14 @@
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Local runtime cache
+.tmp/
+tmp/
+.work/
+.beads.gate.lock
