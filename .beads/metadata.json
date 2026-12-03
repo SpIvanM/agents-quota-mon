@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "agents_quota_mon",
+  "project_id": "079b2165-becd-45a6-8864-558e22fb7f1f"
+}
